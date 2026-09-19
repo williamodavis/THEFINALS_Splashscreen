@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "personal@williamodavis.me",
+                "Name": "williamodavis"
+            }
+        ],
+        "Category": "Splashscreen",
+        "Description": "THE FINALS loading splashscreen",
+        "Id": "com.williamodavis.finalslogo",
+        "License": "GPLv3",
+        "Name": "THE FINALS loading screen",
+        "Version": "1.0"
+    },
+    "X-Plasma-APIVersion": "2"
+}
